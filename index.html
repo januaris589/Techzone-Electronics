@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="view piont" content="width, initial-scale=1.0">
+    <title>TechZone Electronics</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav a{
+            color: white;
+            margin: 10px;
+            text-decoration: non;
+            font-weight: bold;
+        }
+        nav a:hover{
+            color: yellow;
+        }
+
+        section{
+            padding: 20px;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+        }
+
+        th{
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        td{
+            padding: 10px;
+            text-align: center;
+        }
+
+        form{
+            background-color: #333;
+            padding: 20px;
+            width: 50%;
+            margin: auto;
+            border-radius: 5px;
+        }
+
+        input, select, textarea{
+            width: 100px;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        input[type=submit]{
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+    </head>
+
+    <body>
+
+        <header>
+            <h1>TechZone Electronics</h1>
+            <h2>TechZone Electronics Online Store</h2>
+        </header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#Product">#Product</a>
+    <a href="#Order">Order form</a>
+    <a href="#contact">Contact Us</a>
+</nav>
+
+  <sectio id="Product">
+    <h2>Available products</h2>
+
+    <table>
+    <tr>
+        <th>Prtoduct ID</td>
+        <th>Product Name</th>
+        <th>Category</th>
+        <th>Price</th>
+    </tr>    
+
+    <tr>
+        <td>P002</td>
+        <td>Laptop</td>
+        <td>Computers</td>
+        <td>65000</td>
+    </tr>
+
+    <tr>
+        <td>P002</td>
+        <td>Smartphone</td>
+        <td>Mobile devices</td>
+        <td>32000</td>
+    </tr>
+    
+    <tr>
+        <td>p003</td>
+        <td>Wireless Mouse</td>
+        <td>Accessories</td>
+        <td>1500</td>
+    </tr>
+    
+    <tr>
+        <td>p004</td>
+        <td>External Hard Drive</td>
+        <td>Storage</td>
+        <td>8000</td>
+    </tr>
+    
+    </table>
+    </sectio>
+
+    <section>
+    <h2>Customer Order</h2>   
+
+    <form>
+
+        <label>Customer Name</label>
+        <input type="text" name="customername" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Select Product</label>
+        <select name="product">
+        <option>Laptop</option>   
+        <option>Smartphone</option> 
+        <option>Wireless Mouse</option>
+        <option>External Hard Drive</option>
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" name="Quantity" min="1">
+
+        <label>Delivery Address</label>
+        <textarea rows="4"></textarea>
+
+        <label>Payment Method</label><br>
+
+        <input type="radio" name="payment"><M-Pesa>
+        <input type="radio" name="payment"><Card>
+        <input type="radio" name="payment">Cash on <Delivery>
+
+        <input type="submit" value="Submit Order">
+        
+        </form>
+        </section>
+
+        <footer id="Contact">
+        <p>Contant email: info@techzone.co.ke</p>
+        </footer>
+
+        </body>
+        </html>
